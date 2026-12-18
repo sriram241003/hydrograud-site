@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HydroGuard Solutions – Premium Waterproofing & Property Protection</title>
+<meta name="description" content="HydroGuard Solutions – India's trusted waterproofing and property protection experts. Roof, basement, terrace, bathroom, exterior wall, and crack sealing services.">
+<meta name="theme-color" content="#04182A">
+<link rel="icon" href="images/logo-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--deep:#04182A;--deep2:#082B45;--tide:#0F6C8C;--glass:#7FE3E0;--foam:#EAF6F6;--paper:#F6F8F7;--ink:#0B1F2E;--mute:#5B7080;--line:#D8E4E6;--amber:#FFB547;
+--serif:'Fraunces',Georgia,serif;--sans:'Manrope',system-ui,sans-serif;--ease:cubic-bezier(.2,.8,.2,1)}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{font:16px/1.65 var(--sans);color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%;display:block}a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--amber);outline-offset:3px;border-radius:6px}
+.wrap{width:min(1180px,92%);margin:auto}
+h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.1;letter-spacing:-.02em}
+h2{font-size:clamp(2rem,4.6vw,3.3rem);max-width:18ch}
+.lead{color:var(--mute);max-width:56ch;margin-top:14px}
+section{padding:clamp(64px,9vw,120px) 0;position:relative}
+.dark{background:var(--deep);color:#E7F3F5}.dark .lead{color:#9FB8C4}
+.sub{font-weight:600;color:var(--tide);font-size:.95rem;margin-bottom:14px;display:flex;gap:10px;align-items:center}
+.sub:before{content:"";width:28px;height:2px;background:currentColor}
+.dark .sub{color:var(--glass)}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:14px 24px;border-radius:999px;font-weight:700;border:0;cursor:pointer;font:700 1rem var(--sans);transition:transform .3s var(--ease),box-shadow .3s,background .3s;position:relative;overflow:hidden}
+.btn:active{transform:scale(.97)}
+.btn-p{background:var(--amber);color:#2A1A00;box-shadow:0 10px 30px -10px rgba(255,181,71,.7)}
+.btn-p:hover{transform:translateY(-3px);box-shadow:0 16px 36px -10px rgba(255,181,71,.9)}
+.btn-g{background:rgba(255,255,255,.08);color:#fff;border:1px solid rgba(255,255,255,.25);backdrop-filter:blur(10px)}
+.btn-g:hover{background:rgba(255,255,255,.16)}
+/* nav */
+header{position:fixed;inset:0 0 auto;z-index:50;padding:14px 0;transition:.4s var(--ease)}
+header.s{padding:8px 0}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:10px 12px 10px 20px;border-radius:999px;background:rgba(4,24,42,.45);backdrop-filter:blur(18px) saturate(1.4);border:1px solid rgba(255,255,255,.12);color:#fff}
+header.s .nav{background:rgba(4,24,42,.85);box-shadow:0 12px 40px -12px rgba(0,0,0,.5)}
+.logo{display:flex;align-items:center;gap:10px;font:600 1.15rem var(--serif)}
+.lg{display:grid;place-items:center;width:44px;height:44px;border-radius:14px;background:#fff;box-shadow:0 6px 18px -6px rgba(0,0,0,.5)}.lg img{width:34px;height:34px;object-fit:contain}
+.hlogo{width:min(210px,60%);margin:0 auto 18px;border-radius:24px;background:#fff;padding:6px;box-shadow:0 18px 40px -18px rgba(0,0,0,.6)}
+.flogo img{width:130px;border-radius:20px;background:#fff;padding:4px}
+.fly{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin:44px 0 8px}
+.fly button{padding:0;border:0;background:none;cursor:zoom-in;border-radius:24px;overflow:hidden;box-shadow:0 30px 60px -30px rgba(4,24,42,.6);transition:transform .5s var(--ease)}
+.fly button:hover{transform:translateY(-6px) rotate(-.6deg)}
+.fly img{width:100%;height:auto}
+@media(max-width:560px){.fly{grid-template-columns:1fr}}
+.links{display:flex;gap:6px;list-style:none;padding:0}
+.links a{padding:8px 14px;border-radius:999px;font-size:.92rem;font-weight:600;color:#C9DDE4;transition:.25s}
+.links a:hover,.links a.on{background:rgba(255,255,255,.12);color:#fff}
+.nav .btn{padding:10px 20px;font-size:.92rem}
+.burger{display:none;background:none;border:0;color:#fff;width:44px;height:44px;cursor:pointer}
+.burger span{display:block;width:22px;height:2px;background:#fff;margin:5px auto;transition:.3s}
+/* hero */
+.hero{min-height:100svh;background:radial-gradient(120% 80% at 80% 0,#0C4466 0,transparent 55%),linear-gradient(180deg,var(--deep) 0,var(--deep2) 100%);color:#fff;display:flex;align-items:center;padding:130px 0 170px;overflow:hidden}
+#rip{position:absolute;inset:0;width:100%;height:100%;opacity:.55}
+.hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1.2fr .8fr;gap:48px;align-items:center}
+.pill{display:inline-flex;gap:8px;align-items:center;padding:8px 16px;border-radius:999px;background:rgba(127,227,224,.1);border:1px solid rgba(127,227,224,.3);font-size:.88rem;font-weight:600;color:var(--glass);margin-bottom:24px}
+.pill i{width:8px;height:8px;border-radius:50%;background:var(--glass);box-shadow:0 0 0 0 var(--glass);animation:pu 2s infinite}
+@keyframes pu{70%{box-shadow:0 0 0 10px transparent}}
+h1{font-size:clamp(2.6rem,6.6vw,5.2rem)}
+h1 em{font-style:italic;font-weight:400;background:linear-gradient(90deg,var(--glass),#9CC8FF);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p.l{font-size:1.15rem;color:#B4CCD6;max-width:50ch;margin:24px 0 36px}
+.cta{display:flex;gap:14px;flex-wrap:wrap}
+.hcard{padding:28px;border-radius:28px;background:linear-gradient(160deg,rgba(255,255,255,.14),rgba(255,255,255,.04));border:1px solid rgba(255,255,255,.2);backdrop-filter:blur(22px);box-shadow:0 40px 80px -30px rgba(0,0,0,.6);transform:perspective(900px) rotateY(var(--ry,-6deg)) rotateX(var(--rx,2deg));transition:transform .2s}
+.hcard .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;text-align:center}
+.stat b{display:block;font:600 2.2rem var(--serif);color:#fff}
+.stat span{font-size:.78rem;color:#9FB8C4;line-height:1.3;display:block}
+.hcard hr{border:0;border-top:1px solid rgba(255,255,255,.15);margin:22px 0}
+.chk{display:flex;gap:12px;align-items:center;padding:10px 0;font-size:.95rem}
+.chk b{display:block;font-size:.95rem}.chk small{color:#9FB8C4}
+.chk em{font-style:normal;font-size:1.4rem}
+.wave{position:absolute;left:0;right:0;bottom:-1px;height:120px;z-index:3}
+.wave path{animation:sw 14s ease-in-out infinite alternate}
+.wave path:nth-child(2){animation-duration:9s;animation-direction:alternate-reverse}
+@keyframes sw{to{transform:translateX(-90px)}}
+/* marquee */
+.mq{background:var(--paper);overflow:hidden;padding:18px 0 0}
+.mq div{display:flex;gap:14px;width:max-content;animation:mq 28s linear infinite}
+.mq:hover div{animation-play-state:paused}
+.mq span{padding:10px 20px;border-radius:999px;background:#fff;border:1px solid var(--line);font-weight:600;font-size:.92rem;white-space:nowrap}
+@keyframes mq{to{transform:translateX(-50%)}}
+/* about */
+.about{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,6vw,80px);align-items:center}
+.imgs{position:relative;min-height:440px}
+.imgs img{position:absolute;border-radius:24px;object-fit:cover;box-shadow:0 30px 60px -25px rgba(4,24,42,.5);background:var(--foam)}
+.imgs img:first-child{width:68%;height:360px;left:0;top:0}
+.imgs img:nth-child(2){width:56%;height:280px;right:0;bottom:0;border:6px solid var(--paper)}
+.badge{position:absolute;left:8%;bottom:6%;z-index:2;background:var(--deep);color:#fff;border-radius:20px;padding:16px 20px;box-shadow:0 20px 40px -15px rgba(0,0,0,.5)}
+.badge b{font:600 2rem var(--serif);display:block;line-height:1}.badge span{font-size:.82rem;color:var(--glass)}
+.feat{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:32px}
+.feat div{padding:18px;border-radius:18px;background:#fff;border:1px solid var(--line);transition:.35s var(--ease)}
+.feat div:hover{transform:translateY(-4px);border-color:var(--tide);box-shadow:0 18px 40px -22px var(--tide)}
+.feat em{font-style:normal;font-size:1.5rem}.feat b{display:block;margin:6px 0 2px}.feat p{font-size:.88rem;color:var(--mute);line-height:1.5}
+/* services */
+.svc-h{display:flex;justify-content:space-between;align-items:end;flex-wrap:wrap;gap:20px;margin-bottom:48px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+.card{position:relative;padding:32px;border-radius:28px;background:linear-gradient(160deg,rgba(255,255,255,.08),rgba(255,255,255,.02));border:1px solid rgba(255,255,255,.12);overflow:hidden;transition:transform .45s var(--ease),border-color .3s;isolation:isolate}
+.card:before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(320px circle at var(--mx,50%) var(--my,0),rgba(127,227,224,.22),transparent 60%);opacity:0;transition:.4s}
+.card:hover{transform:translateY(-8px);border-color:rgba(127,227,224,.5)}
+.card:hover:before{opacity:1}
+.card .ic{width:56px;height:56px;border-radius:18px;display:grid;place-items:center;font-size:1.7rem;background:rgba(127,227,224,.12);margin-bottom:22px;transition:transform .5s var(--ease)}
+.card:hover .ic{transform:rotate(-8deg) scale(1.1)}
+.card h3{font-size:1.5rem;margin-bottom:10px}.card p{color:#A9C1CC;font-size:.96rem}
+.tag{display:inline-block;margin-top:18px;padding:5px 12px;border-radius:999px;font-size:.8rem;font-weight:700;background:rgba(255,181,71,.15);color:var(--amber)}
+.card .ar{position:absolute;right:24px;top:28px;opacity:.4;transition:.4s var(--ease)}
+.card:hover .ar{opacity:1;transform:translate(4px,-4px);color:var(--glass)}
+/* why */
+.nums{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin:48px 0;border-block:1px solid var(--line)}
+.nums div{padding:32px 20px;border-right:1px solid var(--line)}.nums div:last-child{border:0}
+.nums b{font:600 clamp(2.4rem,5vw,3.8rem) var(--serif);color:var(--tide);display:block;line-height:1}
+.nums span{font-size:.9rem;color:var(--mute);display:block;margin-top:8px}
+.why{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:start}
+.ba{position:relative;aspect-ratio:4/3.2;border-radius:28px;overflow:hidden;box-shadow:0 40px 80px -40px var(--deep);user-select:none;--p:50%}
+.ba>div{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:20px}
+.bad{background:repeating-linear-gradient(100deg,#5b5a4e 0 3px,#6c6a5b 3px 9px),#5b5a4e;background-blend-mode:multiply;color:#fff}
+.bad:after{content:"";position:absolute;inset:0;background:radial-gradient(60% 40% at 30% 80%,rgba(20,30,20,.7),transparent),radial-gradient(40% 30% at 75% 30%,rgba(30,40,30,.6),transparent)}
+.good{background:linear-gradient(135deg,#d8f1ef,#9fd9df);color:var(--deep);clip-path:inset(0 0 0 var(--p))}
+.ba div>div{position:relative;z-index:2}.ba em{font-size:2.6rem;font-style:normal}
+.ba b{display:block;font:600 1.3rem var(--serif)}.ba small{opacity:.85}
+.ba .lb{position:absolute;top:16px;z-index:3;padding:5px 14px;border-radius:999px;background:rgba(0,0,0,.45);backdrop-filter:blur(8px);color:#fff;font-size:.8rem;font-weight:700}
+.ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;z-index:5;margin:0}
+.knob{position:absolute;top:0;bottom:0;left:var(--p);width:3px;background:#fff;z-index:4;pointer-events:none}
+.knob:after{content:"⇔";position:absolute;top:50%;left:50%;translate:-50% -50%;width:46px;height:46px;border-radius:50%;background:#fff;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.35);color:var(--deep);font-weight:700}
+.side{display:grid;gap:14px}
+.side>div{display:flex;gap:16px;padding:20px;border-radius:20px;background:#fff;border:1px solid var(--line);transition:.35s var(--ease)}
+.side>div:hover{transform:translateX(6px);border-color:var(--tide)}
+.side em{font-style:normal;font-size:1.7rem}.side b{display:block}.side p{font-size:.9rem;color:var(--mute);line-height:1.5}
+/* gallery */
+.gal{columns:3 260px;column-gap:16px;margin-top:44px}
+.gal button{display:block;width:100%;padding:0;border:0;margin:0 0 16px;border-radius:20px;overflow:hidden;cursor:zoom-in;background:#0c3550;break-inside:avoid;position:relative}
+.gal img{width:100%;height:auto;min-height:140px;transition:transform .7s var(--ease)}
+.gal button:hover img{transform:scale(1.06)}
+.gal button:after{content:"View";position:absolute;left:12px;bottom:12px;padding:6px 14px;border-radius:999px;background:rgba(255,255,255,.2);backdrop-filter:blur(10px);color:#fff;font-size:.8rem;font-weight:700;opacity:0;translate:0 8px;transition:.35s var(--ease)}
+.gal button:hover:after{opacity:1;translate:0}
+#lb{position:fixed;inset:0;z-index:100;background:rgba(2,10,18,.92);display:none;place-items:center;padding:20px;backdrop-filter:blur(8px)}
+#lb.o{display:grid}#lb img{max-height:88vh;border-radius:16px}
+#lb button{position:absolute;top:18px;right:18px;width:48px;height:48px;border-radius:50%;border:0;background:#fff;font-size:1.3rem;cursor:pointer}
+/* faq */
+.faq{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:start}
+details{border-bottom:1px solid var(--line);padding:6px 0}
+summary{list-style:none;cursor:pointer;padding:20px 40px 20px 0;font:600 1.15rem var(--serif);position:relative}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";position:absolute;right:0;top:50%;translate:0 -50%;width:32px;height:32px;border-radius:50%;background:var(--foam);display:grid;place-items:center;font:500 1.3rem var(--sans);transition:.4s var(--ease);color:var(--tide)}
+details[open] summary:after{rotate:135deg;background:var(--tide);color:#fff}
+details p{color:var(--mute);padding:0 40px 20px 0;animation:fd .5s var(--ease)}
+@keyframes fd{from{opacity:0;translate:0 -8px}}
+.help{margin-top:36px;padding:28px;border-radius:24px;background:var(--deep);color:#fff;position:relative;overflow:hidden}
+.help:after{content:"";position:absolute;right:-60px;top:-60px;width:180px;height:180px;border-radius:50%;background:radial-gradient(var(--tide),transparent 70%)}
+.help a.t{display:block;font:600 1.8rem var(--serif);margin:8px 0 2px}.help small{color:#9FB8C4}.help .btn{margin-top:18px}
+/* cta */
+.band{background:linear-gradient(120deg,#0A4B73,#0F6C8C 55%,#2BA3A8);color:#fff;text-align:center;overflow:hidden}
+.band h2{margin:12px auto 16px;max-width:20ch}.band p{max-width:52ch;margin:0 auto 32px;color:#D3EEF2}.band .cta{justify-content:center}
+.band .sub{justify-content:center;color:var(--amber)}
+/* contact */
+.ct{display:grid;grid-template-columns:.9fr 1.1fr;gap:48px;align-items:start}
+.info{display:grid;gap:12px;margin-top:28px}
+.info a,.info div{display:flex;gap:16px;align-items:center;padding:16px 18px;border-radius:18px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);transition:.3s}
+.info a:hover{background:rgba(255,255,255,.12);transform:translateX(4px)}
+.info em{font-style:normal;font-size:1.4rem}.info b{display:block;font-size:.8rem;color:var(--glass)}.info span{font-size:.97rem}
+.areas{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.areas span{font-size:.84rem;padding:6px 13px;border-radius:999px;border:1px solid rgba(255,255,255,.18);color:#C4DAE2}
+form{padding:clamp(24px,4vw,40px);border-radius:32px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);backdrop-filter:blur(20px);box-shadow:0 40px 80px -40px #000}
+form h3{font-size:1.7rem;margin-bottom:22px}
+.fg{display:grid;grid-template-columns:1fr 1fr;gap:16px}.fg .f{position:relative}.fg .w{grid-column:1/-1}
+.f label{position:absolute;left:16px;top:16px;color:#9FB8C4;font-size:.95rem;pointer-events:none;transition:.25s var(--ease);transform-origin:left}
+.f input,.f select,.f textarea{width:100%;padding:26px 16px 10px;border-radius:14px;border:1px solid rgba(255,255,255,.18);background:rgba(4,24,42,.55);color:#fff;font:inherit;transition:.25s}
+.f select option{color:#000}
+.f textarea{min-height:110px;resize:vertical}
+.f input:focus,.f select:focus,.f textarea:focus{outline:0;border-color:var(--glass);box-shadow:0 0 0 4px rgba(127,227,224,.15)}
+.f input:focus+label,.f input:not(:placeholder-shown)+label,.f textarea:focus+label,.f textarea:not(:placeholder-shown)+label,.f select+label{transform:translateY(-10px) scale(.78);color:var(--glass)}
+form .btn{width:100%;justify-content:center;margin-top:20px}
+#ok{margin-top:14px;font-weight:600;color:var(--glass);min-height:1.4em}
+/* footer */
+footer{background:#020E19;color:#8CA6B3;padding:72px 0 32px;font-size:.93rem}
+.fc{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:36px}
+footer h4{color:#fff;font:600 1.05rem var(--serif);margin-bottom:16px}
+footer ul{list-style:none;padding:0;display:grid;gap:9px}footer a:hover{color:var(--glass)}
+.soc{display:flex;gap:10px;margin-top:20px}.soc a{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.07);transition:.3s}.soc a:hover{background:var(--tide);transform:translateY(-3px)}
+.copy{margin-top:48px;padding-top:24px;border-top:1px solid rgba(255,255,255,.08);display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:.85rem}
+.wa{position:fixed;right:18px;bottom:18px;z-index:60;display:flex;align-items:center;gap:10px;padding:14px 20px;border-radius:999px;background:#25D366;color:#04200F;font-weight:800;box-shadow:0 14px 34px -8px rgba(37,211,102,.7);transition:.3s var(--ease)}
+.wa:hover{transform:translateY(-4px) scale(1.04)}
+.rv{opacity:0;translate:0 24px;transition:opacity .8s var(--ease),translate .8s var(--ease)}.rv.in{opacity:1;translate:0}
+@media(max-width:960px){
+.links,.nav>.btn{display:none}.burger{display:block}
+.links.o{display:grid;position:absolute;top:76px;left:4%;right:4%;padding:14px;border-radius:24px;background:rgba(4,24,42,.96);backdrop-filter:blur(20px);border:1px solid rgba(255,255,255,.12)}
+.hero .wrap,.about,.why,.faq,.ct{grid-template-columns:1fr}
+.hcard{transform:none!important}
+.nums{grid-template-columns:1fr 1fr}.nums div:nth-child(2){border-right:0}.nums div:nth-child(-n+2){border-bottom:1px solid var(--line)}
+.fc{grid-template-columns:1fr 1fr}
+.imgs{min-height:400px}
+}
+@media(max-width:560px){.fg{grid-template-columns:1fr}.feat{grid-template-columns:1fr}.fc{grid-template-columns:1fr}.wa span{display:none}.wa{padding:16px}.imgs img:first-child{height:290px}.imgs img:nth-child(2){height:220px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.rv{opacity:1;translate:0}}
+</style>
+</head>
+<body>
+<header id="hd"><div class="wrap"><nav class="nav" aria-label="Main">
+<a class="logo" href="#hero"><span class="lg"><img src="images/logo-icon.png" alt="" width="40" height="40"></span>HydroGuard Solutions</a>
+<ul class="links" id="lk"><li><a href="#about">About</a></li><li><a href="#services">Services</a></li><li><a href="#why">Why Us</a></li><li><a href="#gallery">Projects</a></li><li><a href="#contact">Contact</a></li></ul>
+<a class="btn btn-p" href="#contact">Free Inspection</a>
+<button class="burger" id="bg" aria-label="Menu" aria-expanded="false"><span></span><span></span></button>
+</nav></div></header>
+
+<section class="hero" id="hero">
+<canvas id="rip" aria-hidden="true"></canvas>
+<div class="wrap">
+<div>
+<div class="pill"><i></i>Trusted Property Protection Experts</div>
+<h1>Protecting Homes From Water Damage — <em>Permanently</em></h1>
+<p class="l">India's most trusted waterproofing specialists. We safeguard your property with certified techniques, advanced materials, and a 10-year structural warranty.</p>
+<div class="cta"><a class="btn btn-p" href="#contact">🔍 Get Free Inspection</a><a class="btn btn-g" href="#services">View Services →</a></div>
+</div>
+<aside class="hcard" id="hc">
+<img class="hlogo" src="images/logo.png" alt="HydroGuard Solutions logo" width="300" height="300">
+<div class="stats"><div class="stat"><b>3+</b><span>Years of Experience</span></div><div class="stat"><b>20+</b><span>Projects Completed</span></div><div class="stat"><b>10yr</b><span>Warranty Offered</span></div></div>
+<hr>
+<div class="chk"><em>✅</em><div><b>ISO Certified</b><small>Industry Standard</small></div></div>
+<div class="chk"><em>⭐</em><div><b>4.9 Rating</b><small>Google Reviews</small></div></div>
+<div class="chk"><em>🏠</em><div><b>20+ Projects</b><small>Protected</small></div></div>
+</aside>
+</div>
+<svg class="wave" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M-100 60c120-40 240-40 360 0s240 40 360 0 240-40 360 0 240 40 360 0 240-40 360 0V120H-100z" fill="#F6F8F7" fill-opacity=".35"/><path d="M-100 80c120-30 240-30 360 0s240 30 360 0 240-30 360 0 240 30 360 0 240-30 360 0V120H-100z" fill="#F6F8F7"/></svg>
+</section>
+
+<div class="mq" aria-label="Highlights"><div>
+<span>🏆 ISO 9001 Certified</span><span>🛡️ 10-Year Warranty</span><span>⚡ 24hr Emergency Response</span><span>💰 Free Inspection</span><span>📍 Tiruvannamalai · Vellore · Villupuram · Puducherry</span>
+<span>🏆 ISO 9001 Certified</span><span>🛡️ 10-Year Warranty</span><span>⚡ 24hr Emergency Response</span><span>💰 Free Inspection</span><span>📍 Tiruvannamalai · Vellore · Villupuram · Puducherry</span>
+</div></div>
+
+<section id="about"><div class="wrap about">
+<div class="imgs rv"><img src="images/WATER%20(1).png" alt="HydroGuard story image 1" loading="lazy"><img src="images/Water%202.png" alt="HydroGuard story image 2" loading="lazy"><div class="badge"><b>20+</b><span>Properties Protected</span></div></div>
+<div class="rv">
+<div class="sub">Our Story</div>
+<h2>Built on Trust, Backed by Science & Expertise</h2>
+<p class="lead">Since 2012, HydroGuard Solutions has been the definitive answer to water intrusion, dampness, and structural leakage across India. We combine advanced polymer-based waterproofing technology with the precision of certified professionals — protecting homes, buildings, and infrastructure from the inside out.</p>
+<div class="feat">
+<div><em>🎓</em><b>Certified Experts</b><p>Our team holds CSWIP & NACE certifications with 12+ years of field experience.</p></div>
+<div><em>💧</em><b>Leak-Proof Guarantee</b><p>100% watertight results using premium crystalline & polyurethane systems.</p></div>
+<div><em>📋</em><b>Long-Term Warranty</b><p>Up to 10 years structural warranty with documented service records.</p></div>
+<div><em>⚡</em><b>Fast Turnaround</b><p>Most residential projects completed within 1–3 days. Zero project delays.</p></div>
+</div></div>
+</div></section>
+
+<section class="dark" id="services"><div class="wrap">
+<div class="svc-h rv"><div><div class="sub">What We Do</div><h2>Comprehensive Waterproofing Services</h2></div><p class="lead" style="margin:0">End-to-end protection for every inch of your property — from roof to foundation.</p></div>
+<div class="grid">
+<a class="card rv" href="#contact"><span class="ar">↗</span><div class="ic">🏠</div><h3>Roof Waterproofing</h3><p>Eliminate roof seepage permanently with advanced APP/SBS membrane systems and crystalline coatings designed for Indian climates.</p><span class="tag">Most Popular</span></a>
+<a class="card rv" href="#contact"><span class="ar">↗</span><div class="ic">🏗️</div><h3>Basement Waterproofing</h3><p>Prevent hydrostatic pressure damage with injection grouting, crystalline membranes, and positive-side waterproofing systems.</p><span class="tag">Foundation Protection</span></a>
+<a class="card rv" href="#contact"><span class="ar">↗</span><div class="ic">☀️</div><h3>Terrace Coating</h3><p>Heat-reflective, UV-resistant polyurethane terrace coatings that reduce indoor temperature by up to 5°C while sealing all cracks.</p><span class="tag">Energy Saving</span></a>
+<a class="card rv" href="#contact"><span class="ar">↗</span><div class="ic">🚿</div><h3>Bathroom Leakage Repair</h3><p>Non-invasive waterproofing treatments for wet areas, bathroom floors, walls, and plumbing joints — no tile removal required.</p><span class="tag">No Demolition</span></a>
+<a class="card rv" href="#contact"><span class="ar">↗</span><div class="ic">🏢</div><h3>Exterior Wall Protection</h3><p>Breathable exterior coatings that repel rain, prevent efflorescence, and keep walls dry while allowing moisture vapor to escape.</p><span class="tag">Facade Protection</span></a>
+<a class="card rv" href="#contact"><span class="ar">↗</span><div class="ic">🔧</div><h3>Crack Sealing & Grouting</h3><p>Structural crack repair using polyurethane injection, epoxy grouting, and flexible fillers that prevent future re-cracking.</p><span class="tag">Structural Repair</span></a>
+</div></div></section>
+
+<section id="why"><div class="wrap">
+<div class="rv"><div class="sub">Why HydroGuard</div><h2>Numbers That Tell Our Story</h2><p class="lead">Decades of expertise, thousands of satisfied clients, and zero-compromise on quality — that's the HydroGuard promise.</p></div>
+<div class="nums rv"><div><b>3+</b><span>Years of waterproofing expertise across India</span></div><div><b data-n="20">20+</b><span>Residential & commercial projects completed</span></div><div><b data-n="98" data-s="%">98%</b><span>Customer satisfaction score based on reviews</span></div><div><b>10yr</b><span>Maximum structural warranty offered</span></div></div>
+<div class="why">
+<div class="rv"><div class="ba" id="ba" role="img" aria-label="Before and after comparison">
+<div class="bad"><div><em>🏚️</em><b>Water Damaged Wall</b><small>Cracks, seepage & dampness</small></div></div>
+<div class="good"><div><em>🏠</em><b>After HydroGuard Treatment</b><small>Sealed, protected & guaranteed</small></div></div>
+<span class="lb" style="left:16px">Before</span><span class="lb" style="right:16px">After</span>
+<div class="knob"></div><input type="range" min="0" max="100" value="50" aria-label="Compare before and after"></div></div>
+<div class="side rv">
+<div><em>🏆</em><span><b>Industry-Leading Warranty</b><p>Up to 10-year structural protection guarantee — fully documented</p></span></div>
+<div><em>🔬</em><span><b>Advanced Diagnostic Technology</b><p>Thermal imaging & moisture meters to detect hidden leaks invisible to the naked eye.</p></span></div>
+<div><em>🌿</em><span><b>Eco-Safe Materials</b><p>All products are VOC-compliant, REACH certified, and safe for families and pets.</p></span></div>
+<div><em>📱</em><span><b>Real-Time Project Tracking</b><p>WhatsApp-based progress updates, photo documentation at every stage.</p></span></div>
+</div></div>
+</div></section>
+
+<section id="gallery" style="padding-top:0"><div class="wrap">
+<div class="rv"><div class="sub">Project Showcase</div><h2>Our Completed Projects</h2><p class="lead">A portfolio of waterproofing excellence across residential, commercial, and industrial properties.</p></div>
+<div class="fly rv"><button data-src="images/flyer-service.jpg"><img src="images/flyer-service.jpg" alt="HydroGuard waterproofing service flyer" loading="lazy"></button><button data-src="images/flyer-protect.jpg"><img src="images/flyer-protect.jpg" alt="Protect your home from leaks — HydroGuard services" loading="lazy"></button></div>
+<div class="gal" id="gal"></div>
+</div></section>
+<div id="lb" role="dialog" aria-modal="true" aria-label="Project photo"><button aria-label="Close">✕</button><img alt="Completed Project — Waterproofing Work"></div>
+
+<section id="faq" style="padding-top:0"><div class="wrap faq">
+<div class="rv"><div class="sub">Common Questions</div><h2>Frequently Asked Questions</h2>
+<div class="help"><div style="position:relative;z-index:1"><span style="font-size:1.6rem">📞</span><h3 style="font-size:1.4rem;margin-top:6px">Still Have Questions?</h3><p style="color:#9FB8C4;font-size:.92rem;margin-top:6px">Our waterproofing consultants are available 7 days a week, 8 AM – 8 PM. Get expert advice at no charge.</p><a class="t" href="tel:+919894633730">+91 98946 33730</a><small>Mon – Sun, 8:00 AM – 8:00 PM</small><br><a class="btn btn-p" href="#contact">Book Free Inspection</a></div></div></div>
+<div class="rv">
+<details open><summary>How long does waterproofing treatment last?</summary><p>Depending on the system used, our treatments last between 5–15 years. We offer tiered warranty packages: 3-year standard, 5-year enhanced, and 10-year premium — all fully documented and transferable.</p></details>
+<details><summary>Do you remove tiles for bathroom waterproofing?</summary><p>In most cases, no. We use injection grouting and crystalline penetration technology that works through existing tiles. Tile removal is only required in severe cases of structural failure, which we'll clearly communicate upfront.</p></details>
+<details><summary>Is the inspection genuinely free?</summary><p>Yes, 100% free. Our expert team will visit your property, conduct a thorough moisture audit using thermal imaging, and provide a detailed written report and quote at no cost and with zero obligation.</p></details>
+<details><summary>What areas do you service?</summary><p>We currently serve Tiruvannamalai, Vellore, Villupuram and Puducherry (Pondicherry), along with nearby towns. Ask us if your location is close by.</p></details>
+<details><summary>How quickly can work begin after inspection?</summary><p>In most cases we can mobilize within 24–48 hours of quote approval. For emergency situations (active leakage causing damage), we provide same-day emergency response teams in select cities.</p></details>
+</div></div></section>
+
+<section class="band"><div class="wrap rv"><div class="sub">Act Before Damage Spreads</div><h2>Protect Your Property Today — Not Tomorrow</h2><p>Water damage worsens exponentially. Every monsoon unprotected costs more than the treatment. One call saves thousands.</p><div class="cta"><a class="btn btn-p" href="tel:+919894633730">📞 Call Now</a><a class="btn btn-g" href="#contact">Get Free Estimate →</a></div></div></section>
+
+<section class="dark" id="contact"><div class="wrap ct">
+<div class="rv"><div class="sub">Get In Touch</div><h2>Request Your Free Property Inspection</h2>
+<div class="info">
+<a href="tel:+919894633730"><em>📞</em><div><b>Call Us</b><span>+91 98946 33730 · Mon – Sun, 8 AM – 8 PM</span></div></a>
+<a href="mailto:hydroguard15@gmail.com"><em>📧</em><div><b>Email</b><span>hydroguard15@gmail.com</span></div></a>
+<div><em>📍</em><div><b>Head Office</b><span>3/1, Melathikkan Street, Tiruvannamalai 606601</span></div></div>
+<a href="https://wa.me/919894633730?text=Hi%20HydroGuard%2C%20I%20need%20a%20free%20inspection"><em>💬</em><div><b>WhatsApp</b><span>+91 98946 33730 · Send us photos of your leakage</span></div></a>
+</div>
+<div class="areas"><span>🗺️ Service Areas</span><span>Tiruvannamalai</span><span>Vellore</span><span>Villupuram</span><span>Puducherry</span></div></div>
+<!-- Paste your existing form endpoint/handler into data-endpoint (or keep your old submit code inside the submit listener). -->
+<form id="fm" class="rv" data-endpoint="">
+<h3>Book Your Free Inspection</h3>
+<div class="fg">
+<div class="f"><input id="n" name="name" placeholder=" " required><label for="n">Full Name</label></div>
+<div class="f"><input id="p" name="phone" type="tel" placeholder=" " required><label for="p">Phone Number</label></div>
+<div class="f"><input id="e" name="email" type="email" placeholder=" "><label for="e">Email Address</label></div>
+<div class="f"><select id="s" name="service" required><option value="">Select service...</option><option>Roof Waterproofing</option><option>Basement Waterproofing</option><option>Terrace Coating</option><option>Bathroom Leakage Repair</option><option>Exterior Wall Protection</option><option>Crack Sealing</option><option>Not Sure — Need Inspection</option></select><label for="s">Service Needed</label></div>
+<div class="f w"><input id="c" name="city" list="cl" placeholder=" " required><datalist id="cl"><option>Tiruvannamalai</option><option>Vellore</option><option>Villupuram</option><option>Puducherry</option></datalist><label for="c">City</label></div>
+<div class="f w"><textarea id="d" name="message" placeholder=" "></textarea><label for="d">Describe Your Issue</label></div>
+</div>
+<button class="btn btn-p" type="submit">🔍 Request Free Inspection →</button><div id="ok" role="status"></div>
+</form>
+</div></section>
+
+<footer><div class="wrap"><div class="fc">
+<div><a href="#hero" class="flogo"><img src="images/logo.png" alt="HydroGuard Solutions" width="150" height="150"></a><p style="margin-top:16px;max-width:32ch">India's most trusted waterproofing and property protection specialists since 2012. ISO certified. 10-year warranty. 20+ projects delivered.</p><div class="soc"><a href="#" aria-label="Facebook">📘</a><a href="#" aria-label="Instagram">📸</a><a href="#" aria-label="YouTube">▶️</a><a href="#" aria-label="LinkedIn">💼</a></div></div>
+<div><h4>Services</h4><ul><li><a href="#services">Roof Waterproofing</a></li><li><a href="#services">Basement Waterproofing</a></li><li><a href="#services">Terrace Coating</a></li><li><a href="#services">Bathroom Leakage</a></li><li><a href="#services">Exterior Wall Protection</a></li><li><a href="#services">Crack Sealing</a></li></ul></div>
+<div><h4>Company</h4><ul><li><a href="#about">About Us</a></li><li><a href="#why">Why Choose Us</a></li><li><a href="#gallery">Projects</a></li><li><a href="#testimonials">Reviews</a></li><li><a href="#faq">FAQ</a></li><li><a href="#contact">Careers</a></li></ul></div>
+<div><h4>Contact</h4><ul><li><a href="tel:+919894633730">+91 98946 33730</a></li><li><a href="mailto:hydroguard15@gmail.com">hydroguard15@gmail.com</a></li><li>3/1, Melathikkan Street, Tiruvannamalai 606601</li><li>Mon–Sun, 8 AM – 8 PM</li><li>🏆 ISO 9001:2015 Certified</li></ul></div>
+</div><div class="copy"><span>© 2024 HydroGuard Solutions. All rights reserved.</span><span>Privacy Policy · Terms of Service · Sitemap</span></div></div></footer>
+<a class="wa" href="https://wa.me/919894633730?text=Hi%20HydroGuard%2C%20I%20need%20a%20free%20inspection">💬 <span>Chat on WhatsApp</span></a>
+
+<script>
+const $=s=>document.querySelector(s),hd=$('#hd');
+addEventListener('scroll',()=>hd.classList.toggle('s',scrollY>40),{passive:true});
+$('#bg').onclick=e=>{const o=$('#lk').classList.toggle('o');e.currentTarget.setAttribute('aria-expanded',o)};
+$('#lk').onclick=e=>{if(e.target.tagName=='A')$('#lk').classList.remove('o')};
+// gallery
+const pics=['p1.jpg','p2.jpg','p3.jpg','p4.jpg','p5.jpg','p6.jpg','p7.jpg','p8.jpg'].concat(['52','53','60','62','65','68','69','70','71','72'].map(n=>'IMG-20260403-WA00'+n+'.jpg')),g=$('#gal'),L=u=>{$('#lb img').src=u;$('#lb').classList.add('o')};
+pics.forEach(f=>{const b=document.createElement('button'),u='images/'+f;b.innerHTML='<img src="'+u+'" alt="Completed Project — Waterproofing Work" loading="lazy">';b.onclick=()=>L(u);g.append(b)});
+document.querySelectorAll('.fly button').forEach(b=>b.onclick=()=>L(b.dataset.src));
+$('#lb').onclick=()=>$('#lb').classList.remove('o');
+addEventListener('keydown',e=>e.key=='Escape'&&$('#lb').classList.remove('o'));
+// reveal + counters
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);
+e.target.querySelectorAll('[data-n]').forEach(c=>{const t=+c.dataset.n,s=c.dataset.s||'+',t0=performance.now();(function f(n){const k=Math.min((n-t0)/1400,1);c.textContent=Math.round(t*(1-Math.pow(1-k,3))).toLocaleString('en-IN')+s;k<1&&requestAnimationFrame(f)})(t0)})}}),{threshold:.15});
+document.querySelectorAll('.rv').forEach(e=>io.observe(e));
+// card spotlight
+document.querySelectorAll('.card').forEach(c=>c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect();c.style.setProperty('--mx',e.clientX-r.left+'px');c.style.setProperty('--my',e.clientY-r.top+'px')}));
+// hero card tilt
+const hc=$('#hc');if(matchMedia('(hover:hover) and (min-width:961px)').matches)$('#hero').addEventListener('pointermove',e=>{const r=hc.getBoundingClientRect();hc.style.setProperty('--ry',((e.clientX-r.left-r.width/2)/r.width*10)+'deg');hc.style.setProperty('--rx',(-(e.clientY-r.top-r.height/2)/r.height*8)+'deg')});
+// before/after
+const ba=$('#ba');ba.querySelector('input').oninput=e=>ba.style.setProperty('--p',e.target.value+'%');
+// ripples
+(function(){const c=$('#rip'),x=c.getContext('2d');if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;let w,h,R=[],last=0;
+const rs=()=>{w=c.width=c.offsetWidth;h=c.height=c.offsetHeight};rs();addEventListener('resize',rs);
+const add=(a,b)=>R.push({x:a,y:b,r:0,a:.7});
+$('#hero').addEventListener('pointermove',e=>{const t=performance.now();if(t-last>140){last=t;const r=c.getBoundingClientRect();add(e.clientX-r.left,e.clientY-r.top)}});
+setInterval(()=>add(Math.random()*w,Math.random()*h*.8),1600);
+(function d(){x.clearRect(0,0,w,h);R=R.filter(o=>o.a>.01);R.forEach(o=>{o.r+=1.6;o.a*=.975;x.strokeStyle='rgba(127,227,224,'+o.a+')';x.lineWidth=1.5;x.beginPath();x.arc(o.x,o.y,o.r,0,7);x.stroke();x.strokeStyle='rgba(127,227,224,'+o.a*.4+')';x.beginPath();x.arc(o.x,o.y,o.r*.6,0,7);x.stroke()});requestAnimationFrame(d)})()})();
+// form
+$('#fm').addEventListener('submit',async e=>{e.preventDefault();const f=e.target,d=Object.fromEntries(new FormData(f)),ok=$('#ok'),ep=f.dataset.endpoint;
+if(ep){try{const r=await fetch(ep,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(d)});if(!r.ok)throw 0;ok.textContent='Request sent. We will call you within 24 hours.';f.reset();return}catch(_){ok.textContent='Could not send. Please call +91 98946 33730 or use WhatsApp.';return}}
+const m=`Hi HydroGuard, I need a free inspection.%0AName: ${d.name}%0APhone: ${d.phone}%0AEmail: ${d.email||'-'}%0AService: ${d.service}%0ACity: ${d.city}%0AIssue: ${d.message||'-'}`;
+ok.textContent='Opening WhatsApp with your details…';open('https://wa.me/919894633730?text='+m,'_blank');});
+</script>
+</body>
+</html>
